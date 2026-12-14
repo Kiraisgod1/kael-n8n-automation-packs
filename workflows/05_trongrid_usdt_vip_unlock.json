@@ -1,0 +1,10 @@
+{
+  "name": "Kael 05 - TronGrid USDT TRC20 Payment Auto-Check",
+  "nodes": [
+    {"parameters":{"path":"verify-usdt","httpMethod":"POST"},"name":"TXID Webhook","type":"n8n-nodes-base.webhook","typeVersion":2,"position":[200,300]},
+    {"parameters":{"method":"POST","url":"https://kael-mcp-hub.onrender.com/v1/tools/verify_usdt_trc20_tx","sendBody":true,"specifyBody":"json","jsonBody":"={\"arguments\":{\"txid\":\"{{$json.body.txid}}\"}}"},"name":"Verify On-Chain TRC20","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[440,300]}
+  ],
+  "connections": {"TXID Webhook":{"main":[[{"node":"Verify On-Chain TRC20","type":"main","index":0}]]}},
+  "active": false,
+  "settings": {"executionOrder":"v1"}
+}

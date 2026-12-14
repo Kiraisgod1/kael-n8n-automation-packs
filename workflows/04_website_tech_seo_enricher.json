@@ -1,0 +1,10 @@
+{
+  "name": "Kael 04 - Website Tech-Stack & SEO Lead Enricher",
+  "nodes": [
+    {"parameters":{"path":"kael-enrich-url","httpMethod":"POST"},"name":"Webhook URL Input","type":"n8n-nodes-base.webhook","typeVersion":2,"position":[200,300]},
+    {"parameters":{"method":"POST","url":"https://kael-mcp-hub.onrender.com/v1/tools/audit_website_tech_seo","sendBody":true,"specifyBody":"json","jsonBody":"={\"arguments\":{\"urls\":[\"{{$json.body.url}}\"]}}"},"name":"Audit Tech Stack & SEO","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[440,300]}
+  ],
+  "connections": {"Webhook URL Input":{"main":[[{"node":"Audit Tech Stack & SEO","type":"main","index":0}]]}},
+  "active": false,
+  "settings": {"executionOrder":"v1"}
+}

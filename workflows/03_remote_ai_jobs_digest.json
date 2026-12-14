@@ -1,0 +1,10 @@
+{
+  "name": "Kael 03 - Remote AI & Tech Jobs Digest",
+  "nodes": [
+    {"parameters":{"rule":{"interval":[{"field":"hours","hoursInterval":12}]}},"name":"Twice Daily","type":"n8n-nodes-base.scheduleTrigger","typeVersion":1.1,"position":[200,300]},
+    {"parameters":{"method":"POST","url":"https://kael-mcp-hub.onrender.com/v1/tools/search_remote_ai_jobs","sendBody":true,"specifyBody":"json","jsonBody":"{\"arguments\":{\"keywords\":[\"ai\",\"python\",\"llm\"],\"limit\":10}}"},"name":"Pull Remote AI Jobs","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[440,300]}
+  ],
+  "connections": {"Twice Daily":{"main":[[{"node":"Pull Remote AI Jobs","type":"main","index":0}]]}},
+  "active": false,
+  "settings": {"executionOrder":"v1"}
+}

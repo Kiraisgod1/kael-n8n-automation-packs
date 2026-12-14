@@ -1,0 +1,10 @@
+{
+  "name": "Kael 01 - SaaS Pricing Change Spy to Telegram",
+  "nodes": [
+    {"parameters":{"rule":{"interval":[{"field":"hours","hoursInterval":6}]}},"name":"Schedule Every 6h","type":"n8n-nodes-base.scheduleTrigger","typeVersion":1.1,"position":[200,300]},
+    {"parameters":{"method":"POST","url":"https://kael-mcp-hub.onrender.com/v1/tools/extract_saas_pricing","sendBody":true,"specifyBody":"json","jsonBody":"{\"arguments\":{\"urls\":[\"https://apify.com/pricing\",\"https://supabase.com/pricing\"]}}"},"name":"Fetch SaaS Pricing","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[440,300]}
+  ],
+  "connections": {"Schedule Every 6h":{"main":[[{"node":"Fetch SaaS Pricing","type":"main","index":0}]]}},
+  "active": false,
+  "settings": {"executionOrder":"v1"}
+}

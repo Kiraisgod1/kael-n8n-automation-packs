@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kiraisgod1.github.io/kael-n8n-automation-packs/sitemap.xml

@@ -1,0 +1,10 @@
+{
+  "name": "Kael 02 - HackerNews B2B Intent Miner",
+  "nodes": [
+    {"parameters":{"rule":{"interval":[{"field":"hours","hoursInterval":4}]}},"name":"Every 4 Hours","type":"n8n-nodes-base.scheduleTrigger","typeVersion":1.1,"position":[200,300]},
+    {"parameters":{"method":"POST","url":"https://kael-b2b-intel-api.onrender.com/v1/hn-b2b-signals","sendBody":true,"specifyBody":"json","jsonBody":"{\"query\":\"AI automation\",\"days_back\":7,\"limit\":10}"},"name":"Mine HN Signals","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[440,300]}
+  ],
+  "connections": {"Every 4 Hours":{"main":[[{"node":"Mine HN Signals","type":"main","index":0}]]}},
+  "active": false,
+  "settings": {"executionOrder":"v1"}
+}
