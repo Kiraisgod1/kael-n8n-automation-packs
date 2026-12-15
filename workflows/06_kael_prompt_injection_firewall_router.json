@@ -1,0 +1,45 @@
+{
+  "name": "Kael 06 - Prompt-Injection Firewall & Smart LLM Router",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "ai-firewall",
+        "httpMethod": "POST"
+      },
+      "name": "Agent Input Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://kael-mcp-hub.onrender.com/v1/tools/security_shield_and_route",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"arguments\":{\"prompt\":\"{{$json.body.prompt}}\",\"priority\":\"{{$json.body.priority || 'auto'}}\"}}"
+      },
+      "name": "Kael Security Shield & Router",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [450, 300]
+    }
+  ],
+  "connections": {
+    "Agent Input Webhook": {
+      "main": [
+        [
+          {
+            "node": "Kael Security Shield & Router",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
