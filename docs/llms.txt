@@ -1,0 +1,15 @@
+# Kael n8n Automation Packs
+
+> Ready-to-import open-core n8n JSON workflows for SaaS pricing intelligence, Hacker News B2B signal mining, remote AI job digests, tech-stack SEO enrichment, TRON USDT TRC20 verification, and AI prompt-injection firewalling.
+
+## Workflows (Direct Raw JSON)
+- [01 SaaS Pricing Change Spy](https://raw.githubusercontent.com/Kiraisgod1/kael-n8n-automation-packs/main/workflows/01_saas_pricing_change_spy.json): Scheduled SaaS pricing tier change monitor.
+- [02 HN B2B Buying Intent Miner](https://raw.githubusercontent.com/Kiraisgod1/kael-n8n-automation-packs/main/workflows/02_hn_b2b_intent_miner.json): 4-hour Hacker News B2B intent feed.
+- [03 Remote AI & Tech Jobs Digest](https://raw.githubusercontent.com/Kiraisgod1/kael-n8n-automation-packs/main/workflows/03_remote_ai_jobs_digest.json): Twice-daily remote AI engineering job digest.
+- [04 Website Tech-Stack Enricher](https://raw.githubusercontent.com/Kiraisgod1/kael-n8n-automation-packs/main/workflows/04_website_tech_seo_enricher.json): Webhook CRM tech-stack + SEO JSON-LD enricher.
+- [05 TronGrid USDT Payment Verifier](https://raw.githubusercontent.com/Kiraisgod1/kael-n8n-automation-packs/main/workflows/05_trongrid_usdt_vip_unlock.json): Automated on-chain TRC20 USDT payment check.
+- [06 Prompt-Injection Firewall & Smart LLM Router](https://raw.githubusercontent.com/Kiraisgod1/kael-n8n-automation-packs/main/workflows/06_kael_prompt_injection_firewall_router.json): Sanitizes LLM/agent webhooks against prompt injection/SSRF and picks fast vs. deep model tiers.
+
+## Documentation & Pro Bundle
+- [Landing Page & Previews](https://kiraisgod1.github.io/kael-n8n-automation-packs/): Browse and download workflows or unlock the $29 Pro Agency Bundle (`https://paypal.me/davidubai/29`).
+- [GitHub Repository](https://github.com/Kiraisgod1/kael-n8n-automation-packs): Full repository source.
